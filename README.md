@@ -9,6 +9,9 @@
 
 이 저장소는 공동 연구 저장소 [xorren/python-code-plagiarism-checker](https://github.com/xorren/python-code-plagiarism-checker)의 코드와 커밋 기록을 그대로 가져와, 논문 내용과 실험 결과를 정리한 것입니다. 라이선스(AGPLv3)는 원본을 따릅니다.
 
+## 공동 연구와 역할
+이 연구는 김성민·이원찬이 함께 개발했으며, 코드 저장소는 제1저자가 관리·업로드했습니다.
+
 ---
 
 ## 왜 바이트코드인가
